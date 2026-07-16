@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JWN9MV525V.com.grailpay.banklink.sample"],
+        "components": [
+          {
+            "/": "/bank-link-oauth",
+            "comment": "BankLink iOS OAuth return"
+          },
+          {
+            "/": "/bank-link-oauth/*",
+            "comment": "BankLink iOS OAuth return subpaths"
+          }
+        ]
+      }
+    ]
+  }
+}

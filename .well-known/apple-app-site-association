@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["JWN9MV525V.com.grailpay.banklink.sample"],
+        "appIDs": ["RU4LSQQUMP.com.grailpay.banklink.sample"],
         "components": [
           {
             "/": "/bank-link-oauth",
